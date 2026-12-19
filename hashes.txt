@@ -1,0 +1,16 @@
+# SHA-256 hashes, Warhawk Revived for Windows 0.1.0 build 50
+# Recorded December 18, 2026 from the installer downloaded from api.warhawk.gg via warhawk.gg/download.
+
+# Installer (matches the checksum published on warhawk.gg/download)
+f08669fc08e3447138443d7e5cbbe293b06e2acd0e0f8a8812e517b054355833  WarhawkRevived-windows-0.1.0-b50-setup.exe
+
+# Project binaries (signed by Eunoia Software LLC)
+f1e307982f2119fcfa3ea2ff695bbe1a378ee017f1e45fca52e66ea8771a947f  warhawk-launcher.exe
+7e4c14ab1bdc197b265cc564e004b94e2df9c2dab43b089324aa0d1ef93c3e95  versions/50/warhawk.exe
+6e30f9ec54bb71d146f48fc0614c9dea26442d0d22a450d0e42fc7277fc0d1ee  versions/50/wr_dlss.dll
+
+# Vendor upscaler DLLs
+12a5081257ec95b0b53ad51b4a87fb3c03f97fe0bbb59f9496968f8d50ef93a6  versions/50/amd_fidelityfx_dx12.dll
+a1624cc4238fef046f30c4d80ce3f47be63fc5f5373f49e3ee9edb9960f54c78  versions/50/amd_fidelityfx_vk.dll
+251659dd84a3e84de67c886a4186e01f3eca49b00641906fe38bb6b807e5d5b7  versions/50/libxess.dll
+d00b5b0ab29c3ca101b70c3a5ecb3a01b7ef33766a3383a28a18623083e6123e  versions/50/nvngx_dlss.dll
